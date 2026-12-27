@@ -1,0 +1,303 @@
+{
+ "technicians": [
+  {
+   "id": "T1",
+   "name": "Suresh"
+  },
+  {
+   "id": "T2",
+   "name": "Anil"
+  },
+  {
+   "id": "T3",
+   "name": "Kavita"
+  }
+ ],
+ "customers": [
+  {
+   "id": "C01",
+   "name": "Asha Patil",
+   "phone": "+91-9000000001"
+  },
+  {
+   "id": "C02",
+   "name": "Ravi Sharma",
+   "phone": "+91-9000000002"
+  },
+  {
+   "id": "C03",
+   "name": "Meena Joshi",
+   "phone": "+91-9000000003"
+  },
+  {
+   "id": "C04",
+   "name": "Imran Khan",
+   "phone": "+91-9000000004"
+  },
+  {
+   "id": "C05",
+   "name": "Sunita Rao",
+   "phone": "+91-9000000005"
+  },
+  {
+   "id": "C06",
+   "name": "Vikas Gupta",
+   "phone": "+91-9000000006"
+  },
+  {
+   "id": "C07",
+   "name": "Farah Shaikh",
+   "phone": "+91-9000000007"
+  },
+  {
+   "id": "C08",
+   "name": "Deepak Verma",
+   "phone": "+91-9000000008"
+  },
+  {
+   "id": "C09",
+   "name": "Neha Kulkarni",
+   "phone": "+91-9000000009"
+  },
+  {
+   "id": "C10",
+   "name": "Arjun Nair",
+   "phone": "+91-9000000010"
+  },
+  {
+   "id": "C11",
+   "name": "Pooja Singh",
+   "phone": "+91-9000000011"
+  },
+  {
+   "id": "C12",
+   "name": "Manoj Tiwari",
+   "phone": "+91-9000000012"
+  },
+  {
+   "id": "C13",
+   "name": "Kiran Das",
+   "phone": "+91-9000000013"
+  },
+  {
+   "id": "C14",
+   "name": "Rohit Jain",
+   "phone": "+91-9000000014"
+  }
+ ],
+ "visits": [
+  {
+   "id": "V01",
+   "customer_id": "C01",
+   "slot": "09-11",
+   "appliance": "AC",
+   "script": {
+    "answers": true,
+    "keys": [
+     "1"
+    ],
+    "replies": [
+     "AC thanda nahi kar raha, City Mall ke paas, subah 9 se 11 aana"
+    ]
+   }
+  },
+  {
+   "id": "V02",
+   "customer_id": "C02",
+   "slot": "09-11",
+   "appliance": "Refrigerator",
+   "script": {
+    "answers": true,
+    "keys": [
+     "7",
+     "1"
+    ],
+    "replies": [
+     "Fridge is making a loud noise, near Hanuman Mandir, 9 to 11 is fine"
+    ]
+   }
+  },
+  {
+   "id": "V03",
+   "customer_id": "C03",
+   "slot": "09-11",
+   "appliance": "Washing machine",
+   "script": {
+    "answers": false,
+    "keys": [],
+    "replies": []
+   }
+  },
+  {
+   "id": "V04",
+   "customer_id": "C04",
+   "slot": "11-13",
+   "appliance": "Geyser",
+   "script": {
+    "answers": true,
+    "keys": [
+     "1"
+    ],
+    "replies": [
+     "Actually, I will not be home",
+     "Cancel it please"
+    ]
+   }
+  },
+  {
+   "id": "V05",
+   "customer_id": "C05",
+   "slot": "11-13",
+   "appliance": "Refrigerator",
+   "script": {
+    "answers": true,
+    "keys": [
+     "1"
+    ],
+    "replies": [
+     "Fridge is not cooling, near SBI ATM",
+     "Come sometime after lunch, maybe",
+     "not sure, I will see"
+    ]
+   }
+  },
+  {
+   "id": "V06",
+   "customer_id": "C06",
+   "slot": "11-13",
+   "appliance": "AC",
+   "script": {
+    "answers": true,
+    "keys": [
+     "3"
+    ],
+    "replies": [
+     "AC is leaking water, opposite Central Park, can you come 9 to 11?",
+     "Then 4 to 6"
+    ]
+   }
+  },
+  {
+   "id": "V07",
+   "customer_id": "C07",
+   "slot": "14-16",
+   "appliance": "Microwave",
+   "script": {
+    "answers": true,
+    "keys": [
+     "1"
+    ],
+    "replies": [
+     "There is a burning smell from the microwave, near Metro Station"
+    ]
+   }
+  },
+  {
+   "id": "V08",
+   "customer_id": "C08",
+   "slot": "14-16",
+   "appliance": "Washing machine",
+   "script": {
+    "answers": true,
+    "keys": [
+     "1"
+    ],
+    "replies": [
+     "Washing machine is not spinning, behind DPS School, 2 to 4. How much will the repair cost?"
+    ]
+   }
+  },
+  {
+   "id": "V09",
+   "customer_id": "C09",
+   "slot": "16-18",
+   "appliance": "AC",
+   "script": {
+    "answers": true,
+    "keys": [
+     "Do not call me again"
+    ],
+    "replies": []
+   }
+  },
+  {
+   "id": "V10",
+   "customer_id": "C10",
+   "slot": "16-18",
+   "appliance": "Cooler",
+   "script": {
+    "answers": true,
+    "keys": [
+     "2"
+    ],
+    "replies": []
+   }
+  }
+ ],
+ "waiting_list": [
+  {
+   "id": "W1",
+   "customer_id": "C11",
+   "priority": 1,
+   "preferred_slots": [
+    "11-13"
+   ],
+   "problem": "Appliance repair",
+   "script": {
+    "answers": true,
+    "keys": [
+     "1"
+    ],
+    "replies": []
+   }
+  },
+  {
+   "id": "W2",
+   "customer_id": "C12",
+   "priority": 2,
+   "preferred_slots": [
+    "11-13",
+    "16-18"
+   ],
+   "problem": "Appliance repair",
+   "script": {
+    "answers": false,
+    "keys": [],
+    "replies": []
+   }
+  },
+  {
+   "id": "W3",
+   "customer_id": "C13",
+   "priority": 3,
+   "preferred_slots": [
+    "16-18"
+   ],
+   "problem": "Appliance repair",
+   "script": {
+    "answers": true,
+    "keys": [
+     "1"
+    ],
+    "replies": []
+   }
+  },
+  {
+   "id": "W4",
+   "customer_id": "C14",
+   "priority": 4,
+   "preferred_slots": [
+    "11-13",
+    "09-11"
+   ],
+   "problem": "Appliance repair",
+   "script": {
+    "answers": true,
+    "keys": [
+     "2"
+    ],
+    "replies": []
+   }
+  }
+ ]
+}
